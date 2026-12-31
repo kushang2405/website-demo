@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Weekly stock and PTR/PTC pricing: Awadh MedCentre &amp; Pharmacy</title>
+  <meta name="description" content="Searchable weekly medicine stock list with hospital PTR, PTC, MRP, and CSV export compliant with UP FSDA Circular 3208." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="assets/js/tailwind-config.js"></script>
+
+  <link rel="stylesheet" href="assets/css/main.css" />
+  <link rel="stylesheet" href="assets/css/stock.css" />
+  <link rel="stylesheet" href="assets/css/media.css" />
+</head>
+<body>
+  <div id="site-header"></div>
+
+  <main>
+    <section class="page-hero">
+      <div class="site-container">
+        <div class="page-hero-grid">
+          <div data-reveal>
+            <nav class="breadcrumb" aria-label="Breadcrumb">
+              <a href="index.html">Overview</a>
+              <span aria-hidden="true">/</span>
+              <span>Stock and PTR/PTC</span>
+            </nav>
+            <h1 class="page-title">Weekly medicine stock</h1>
+            <p class="section-lead">Searchable inventory and pricing ledger for retail medical stores and hospital-attached pharmacies.</p>
+          </div>
+
+          <div class="page-meta-box" data-reveal="scale">
+            <div class="text-xs text-muted mb-1">Weekly sync status</div>
+            <div class="font-mono-data text-sm font-medium text-ink">24 Dec 2026, 08:30 IST</div>
+            <div class="font-mono-data text-xs text-muted mt-1">Next cycle: 31 Dec 2026</div>
+            <div class="mt-3 pt-3 border-t border-rule flex items-center justify-between">
+              <span class="font-mono-data text-xs text-ink-2">UP-LKO-20-2026-04819</span>
+              <span class="status-badge status-ok">Live</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-band">
+      <div class="site-container">
+        <div class="stock-summary-strip" data-reveal>
+          <div class="stock-stat-cell">
+            <div class="stock-stat-label">Listed formulations</div>
+            <div class="stock-stat-value" id="statTotalSkus">0</div>
+          </div>
+          <div class="stock-stat-cell">
+            <div class="stock-stat-label">In stock</div>
+            <div class="stock-stat-value" id="statInStock">0</div>
+          </div>
+          <div class="stock-stat-cell">
+            <div class="stock-stat-label">Low stock</div>
+            <div class="stock-stat-value" id="statLowStock">0</div>
+          </div>
+          <div class="stock-stat-cell">
+            <div class="stock-stat-label">Update cycle</div>
+            <div class="stock-stat-value">7 days</div>
+          </div>
+        </div>
+
+        <div class="table-toolbar-meta" data-reveal>
+          <div class="stock-mode-tabs" role="tablist" aria-label="Pharmacy disclosure mode">
+            <button
+              class="mode-tab-btn is-active"
+              type="button"
+              role="tab"
+              aria-selected="true"
+              data-view-mode="hospital"
+            >
+              Hospital PTR + PTC
+            </button>
+            <button
+              class="mode-tab-btn"
+              type="button"
+              role="tab"
+              aria-selected="false"
+              data-view-mode="retail"
+            >
+              Retail basic
+            </button>
+          </div>
+
+          <button class="btn btn-outline btn-sm" id="exportCsvBtn" type="button">
+            Export weekly CSV
+          </button>
+        </div>
+
+        <div class="stock-toolbar" data-reveal>
+          <div class="stock-search-wrap">
+            <label class="field-label" for="stockSearch">Search</label>
+            <input
+              type="search"
+              id="stockSearch"
+              class="field-input"
+              placeholder="Brand, generic, or manufacturer"
+            />
+          </div>
+
+          <div>
+            <label class="field-label" for="stockCategory">Category</label>
+            <select id="stockCategory" class="field-select">
+              <option value="all">All categories</option>
+            </select>
+          </div>
+
+          <div>
+            <label class="field-label" for="stockStatus">Availability</label>
+            <select id="stockStatus" class="field-select">
+              <option value="all">All statuses</option>
+              <option value="In Stock">In stock</option>
+              <option value="Low Stock">Low stock</option>
+            </select>
+          </div>
+
+          <button type="button" class="btn btn-outline" id="resetFiltersBtn">Reset</button>
+        </div>
+
+        <div class="table-toolbar-meta">
+          <div class="results-count" id="stockResultsCount">Loading inventory</div>
+          <div class="text-xs text-muted">Toggle tabs above to show or hide PTR columns.</div>
+        </div>
+
+        <div class="data-table-wrap" data-reveal>
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>Brand and generic</th>
+                <th>Category</th>
+                <th>Pack size</th>
+                <th class="hospital-col">Manufacturer</th>
+                <th class="col-num hospital-col">PTR (₹)</th>
+                <th class="col-num">PTC (₹)</th>
+                <th class="col-num">MRP (₹)</th>
+                <th class="col-num hospital-col">MRP vs PTR</th>
+                <th class="col-num">Qty</th>
+                <th>Status</th>
+              </tr>
+            </thead>
+            <tbody id="stockTableBody"></tbody>
+          </table>
+        </div>
+
+        <div class="empty-state hidden" id="stockEmptyState">
+          <p class="font-display text-xl text-ink mb-1">No matching medicines found</p>
+          <p class="text-sm text-ink-2">Clear your search or pick another category.</p>
+        </div>
+
+        <div class="disclosure-banner" data-reveal>
+          <strong>Demo notice:</strong> Sample pricing shows how hospital-attached pharmacies present manufacturer name, brand and generic name, PTR (purchase price), PTC (selling price), and printed MRP transparently. This is a disclosure norm, not a price-cap order.
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer"></div>
+
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/layout.js"></script>
+  <script src="assets/js/main.js"></script>
+  <script src="assets/js/stock.js"></script>
+  <script src="assets/js/custom-select.js"></script>
+</body>
+</html>

@@ -1,0 +1,189 @@
+/* ==========================================================================
+   STOCK & PTR/PTC PRICING PAGE STYLES (stock.html) — Apple Monochrome Glass
+   ========================================================================== */
+
+.stock-summary-strip {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 20px;
+  margin-bottom: 28px;
+}
+
+.stock-stat-cell {
+  border-radius: var(--radius-card);
+  border: 1px solid var(--glass-border);
+  background-color: var(--glass-bg-strong);
+  backdrop-filter: var(--glass-blur);
+  -webkit-backdrop-filter: var(--glass-blur);
+  padding: 24px;
+  box-shadow: var(--shadow-card);
+}
+
+.stock-stat-label {
+  font-size: 0.84rem;
+  color: var(--color-muted);
+  margin-bottom: 8px;
+}
+
+.stock-stat-value {
+  font-family: var(--font-display);
+  font-size: 2.15rem;
+  font-weight: 700;
+  letter-spacing: -0.03em;
+  line-height: 1.05;
+  color: var(--color-ink);
+  font-variant-numeric: tabular-nums;
+}
+
+/* Apple Segmented Control Tabs */
+.stock-mode-tabs {
+  display: inline-flex;
+  border: 1px solid var(--color-rule);
+  background-color: var(--color-paper-2);
+  border-radius: var(--radius-pill);
+  padding: 4px;
+  gap: 4px;
+}
+
+.mode-tab-btn {
+  padding: 9px 20px;
+  border: 0;
+  border-radius: var(--radius-pill);
+  background: transparent;
+  font-size: 0.86rem;
+  font-weight: 500;
+  color: var(--color-ink-2);
+  cursor: pointer;
+  transition: background-color var(--dur-fast) var(--ease-apple),
+    color var(--dur-fast) var(--ease-apple),
+    box-shadow var(--dur-fast) var(--ease-apple);
+}
+
+.mode-tab-btn:hover {
+  color: var(--color-ink);
+}
+
+.mode-tab-btn.is-active {
+  background-color: var(--color-ink);
+  color: var(--color-surface);
+  box-shadow: var(--shadow-card);
+}
+
+.table-toolbar-meta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+  margin-bottom: 18px;
+}
+
+.stock-toolbar {
+  position: relative;
+  z-index: 25;
+  display: grid;
+  grid-template-columns: minmax(0, 1.5fr) minmax(0, 0.75fr) minmax(0, 0.75fr) auto;
+  gap: 16px;
+  align-items: end;
+  padding: 22px;
+  border-radius: var(--radius-card);
+  background-color: var(--glass-bg-strong);
+  backdrop-filter: var(--glass-blur);
+  -webkit-backdrop-filter: var(--glass-blur);
+  border: 1px solid var(--color-rule);
+  margin-bottom: 20px;
+  box-shadow: var(--shadow-card);
+}
+
+.results-count {
+  font-size: 0.86rem;
+  font-weight: 500;
+  color: var(--color-ink-2);
+}
+
+.data-table-wrap {
+  width: 100%;
+  overflow-x: auto;
+  border-radius: var(--radius-card);
+  border: 1px solid var(--color-rule);
+  background-color: var(--color-surface);
+  box-shadow: var(--shadow-card);
+}
+
+.data-table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 820px;
+}
+
+.data-table thead {
+  background-color: var(--color-paper);
+  border-bottom: 1px solid var(--color-rule);
+}
+
+.data-table th {
+  padding: 16px;
+  text-align: left;
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: var(--color-ink-2);
+  white-space: nowrap;
+}
+
+.data-table th.col-num,
+.data-table td.col-num {
+  text-align: right;
+}
+
+.data-table td {
+  padding: 16px;
+  border-bottom: 1px solid var(--color-rule);
+  font-size: 0.88rem;
+  vertical-align: middle;
+}
+
+.data-table tbody tr:hover {
+  background-color: var(--color-paper);
+}
+
+.data-table tbody tr:last-child td {
+  border-bottom: 0;
+}
+
+.hospital-col.is-hidden {
+  display: none;
+}
+
+.med-primary-name {
+  font-weight: 600;
+  color: var(--color-ink);
+  display: block;
+}
+
+.med-generic-name {
+  font-size: 0.78rem;
+  color: var(--color-muted);
+  display: block;
+  margin-top: 2px;
+}
+
+.empty-state {
+  padding: 48px 24px;
+  text-align: center;
+  border-radius: var(--radius-card);
+  border: 1px solid var(--color-rule);
+  background-color: var(--color-surface);
+  color: var(--color-ink-2);
+  margin-top: 16px;
+}
+
+.disclosure-banner {
+  margin-top: 24px;
+  padding: 18px 22px;
+  border-radius: var(--radius-card);
+  border: 1px solid var(--color-rule-strong);
+  background-color: var(--color-surface);
+  font-size: 0.88rem;
+  line-height: 1.58;
+  color: var(--color-ink-2);
+}

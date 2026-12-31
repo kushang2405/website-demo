@@ -1,0 +1,696 @@
+/* ==========================================================================
+   10 APPLE-STYLE TRANSLUCENT HERO OPTIONS GALLERY (hero-options.css)
+   Uses :root tokens exclusively. Zero inline CSS.
+   ========================================================================== */
+
+.picker-wrap {
+  position: sticky;
+  top: calc(var(--header-height) + 12px);
+  z-index: 80;
+  display: flex;
+  justify-content: center;
+  padding: 0 16px;
+  margin-top: 16px;
+  margin-bottom: 16px;
+  pointer-events: none;
+}
+
+.picker-bar {
+  pointer-events: auto;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 8px;
+  border-radius: var(--radius-pill);
+  background-color: var(--glass-bg-strong);
+  backdrop-filter: var(--glass-blur);
+  -webkit-backdrop-filter: var(--glass-blur);
+  border: 1px solid var(--glass-border);
+  box-shadow: var(--shadow-lift);
+  max-width: 100%;
+  overflow-x: auto;
+}
+
+.picker-btn {
+  height: 32px;
+  min-width: 36px;
+  padding: 0 10px;
+  border-radius: var(--radius-pill);
+  border: 0;
+  background-color: transparent;
+  color: var(--color-ink-2);
+  font-size: 0.78rem;
+  font-weight: 600;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: background-color var(--dur-fast) var(--ease-apple),
+    color var(--dur-fast) var(--ease-apple);
+}
+
+.picker-btn:hover {
+  background-color: var(--color-rule);
+  color: var(--color-ink);
+}
+
+.picker-btn.is-active {
+  background-color: var(--color-ink);
+  color: var(--color-surface);
+}
+
+.hero-option-block {
+  position: relative;
+  border-bottom: 1px solid var(--color-rule);
+  padding-top: 24px;
+  padding-bottom: 48px;
+}
+
+.hero-option-meta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+  margin-bottom: 16px;
+}
+
+.hero-option-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--color-ink);
+}
+
+.hero-option-num {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 28px;
+  height: 28px;
+  border-radius: var(--radius-pill);
+  background-color: var(--color-ink);
+  color: var(--color-surface);
+  font-size: 0.76rem;
+  font-weight: 600;
+}
+
+.hero-option-tag {
+  font-size: 0.8rem;
+  color: var(--color-muted);
+}
+
+.hero-actions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+/* Shared Hero Typography */
+.h-display-xl {
+  font-size: clamp(2.6rem, 5.2vw, 4.75rem);
+  font-weight: 700;
+  letter-spacing: -0.04em;
+  line-height: 1.03;
+}
+
+.h-display-lg {
+  font-size: clamp(2.25rem, 4.2vw, 3.75rem);
+  font-weight: 700;
+  letter-spacing: -0.036em;
+  line-height: 1.05;
+}
+
+.h-sub-lg {
+  font-size: clamp(1rem, 1.5vw, 1.22rem);
+  line-height: 1.48;
+  font-weight: 400;
+  margin: 0;
+}
+
+/* --------------------------------------------------------------------------
+   OPTION 1: Full-Bleed Cinematic Pharmacy + Frosted Glass Bottom Dock
+   -------------------------------------------------------------------------- */
+.h1-stage {
+  position: relative;
+  min-height: 620px;
+  border-radius: var(--radius-panel);
+  overflow: hidden;
+  display: flex;
+  align-items: flex-end;
+  padding: 36px;
+  box-shadow: var(--shadow-lift);
+}
+
+.h1-bg-img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.h1-scrim {
+  position: absolute;
+  inset: 0;
+  background: var(--scrim-hero);
+}
+
+.h1-bottom {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+}
+
+.h1-copy {
+  max-width: 720px;
+  color: var(--color-surface);
+}
+
+.h1-dock {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 12px;
+  padding: 16px;
+  border-radius: var(--radius-card);
+  background-color: var(--glass-bg-dark);
+  backdrop-filter: var(--glass-blur);
+  -webkit-backdrop-filter: var(--glass-blur);
+  border: 1px solid var(--glass-border-dark);
+}
+
+.h1-dock-cell {
+  padding: 10px 14px;
+  border-radius: var(--radius-md);
+  background-color: var(--glass-bg-dark-soft);
+}
+
+.h1-dock-key {
+  font-size: 0.72rem;
+  color: var(--color-obsidian-muted);
+  margin-bottom: 4px;
+}
+
+.h1-dock-val {
+  font-family: var(--font-outlier);
+  font-size: 0.82rem;
+  color: var(--color-surface);
+}
+
+/* --------------------------------------------------------------------------
+   OPTION 2: Centered Apple Keynote + Floating Glass Live Portal Window
+   -------------------------------------------------------------------------- */
+.h2-stage {
+  border-radius: var(--radius-panel);
+  padding: 72px 32px 0 32px;
+  text-align: center;
+  overflow: hidden;
+  border: 1px solid var(--color-rule);
+  background: radial-gradient(circle at 20% 20%, var(--ambient-a), transparent 44%),
+    radial-gradient(circle at 80% 10%, var(--ambient-b), transparent 40%),
+    var(--color-surface);
+}
+
+.h2-copy {
+  max-width: 760px;
+  margin: 0 auto 36px auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 18px;
+}
+
+.h2-window {
+  max-width: 1040px;
+  margin: 0 auto;
+  padding: 20px 24px 0 24px;
+  border-radius: var(--radius-panel) var(--radius-panel) 0 0;
+  background-color: var(--glass-bg);
+  backdrop-filter: var(--glass-blur);
+  -webkit-backdrop-filter: var(--glass-blur);
+  border: 1px solid var(--glass-border);
+  border-bottom: 0;
+  box-shadow: var(--shadow-lift);
+  text-align: left;
+}
+
+.h2-window-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding-bottom: 16px;
+  border-bottom: 1px solid var(--color-rule);
+  flex-wrap: wrap;
+}
+
+.h2-window-rows {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+  padding: 20px 0 28px 0;
+}
+
+.h2-mini-card {
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-rule);
+  border-radius: var(--radius-md);
+  padding: 16px;
+}
+
+/* --------------------------------------------------------------------------
+   OPTION 3: Asymmetric Split + Stacked Frosted Glass Depth Cards
+   -------------------------------------------------------------------------- */
+.h3-stage {
+  border-radius: var(--radius-panel);
+  padding: 56px 40px;
+  border: 1px solid var(--color-rule);
+  background: radial-gradient(circle at 80% 40%, var(--ambient-a), transparent 46%),
+    var(--color-paper);
+}
+
+.h3-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 0.95fr) minmax(0, 1.05fr);
+  gap: 48px;
+  align-items: center;
+}
+
+.h3-visual {
+  position: relative;
+  min-height: 460px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.h3-photo-back {
+  width: 92%;
+  height: 400px;
+  border-radius: var(--radius-panel);
+  overflow: hidden;
+  box-shadow: var(--shadow-lift);
+}
+
+.h3-photo-back img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.h3-float-top {
+  position: absolute;
+  top: 16px;
+  right: 0;
+  width: 260px;
+  padding: 16px;
+}
+
+.h3-float-bottom {
+  position: absolute;
+  bottom: 12px;
+  left: 0;
+  width: 290px;
+  padding: 16px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.h3-thumb {
+  width: 52px;
+  height: 52px;
+  border-radius: 12px;
+  overflow: hidden;
+  flex-shrink: 0;
+}
+
+.h3-thumb img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: top;
+}
+
+/* --------------------------------------------------------------------------
+   OPTION 4: Full-Width Frosted Sheet Over Blurred Photography
+   -------------------------------------------------------------------------- */
+.h4-stage {
+  position: relative;
+  border-radius: var(--radius-panel);
+  overflow: hidden;
+  padding: 56px 36px;
+}
+
+.h4-blur-bg {
+  position: absolute;
+  inset: -24px;
+  width: calc(100% + 48px);
+  height: calc(100% + 48px);
+  object-fit: cover;
+  filter: blur(22px) saturate(130%);
+  transform: scale(1.06);
+}
+
+.h4-inner {
+  position: relative;
+  z-index: 2;
+  display: grid;
+  grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr);
+  gap: 40px;
+  align-items: center;
+  padding: 44px;
+}
+
+.h4-photo-sharp {
+  aspect-ratio: 4 / 3;
+  border-radius: var(--radius-card);
+  overflow: hidden;
+  box-shadow: var(--shadow-lift);
+}
+
+.h4-photo-sharp img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* --------------------------------------------------------------------------
+   OPTION 5: Interactive Spotlight Medicine Search Glass Hero
+   -------------------------------------------------------------------------- */
+.h5-stage {
+  border-radius: var(--radius-panel);
+  padding: 72px 32px;
+  border: 1px solid var(--color-rule);
+  background: radial-gradient(circle at 50% 0%, var(--ambient-a), transparent 52%),
+    radial-gradient(circle at 80% 80%, var(--ambient-b), transparent 44%),
+    var(--color-surface);
+  text-align: center;
+}
+
+.h5-search-shell {
+  max-width: 720px;
+  margin: 32px auto 0 auto;
+  padding: 10px;
+  border-radius: var(--radius-pill);
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.h5-search-input {
+  flex: 1;
+  border: 0;
+  background: transparent;
+  padding: 10px 16px;
+  font-size: 1rem;
+  color: var(--color-ink);
+  outline: none;
+}
+
+.h5-results {
+  max-width: 720px;
+  margin: 16px auto 0 auto;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  text-align: left;
+}
+
+.h5-res-card {
+  padding: 14px 16px;
+  border-radius: var(--radius-md);
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-rule);
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  align-items: center;
+}
+
+/* --------------------------------------------------------------------------
+   OPTION 6: Apple Bento Glass Hero Grid
+   -------------------------------------------------------------------------- */
+.h6-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr);
+  gap: 16px;
+}
+
+.h6-lead {
+  position: relative;
+  min-height: 500px;
+  border-radius: var(--radius-panel);
+  overflow: hidden;
+  display: flex;
+  align-items: flex-end;
+  padding: 36px;
+  box-shadow: var(--shadow-card);
+}
+
+.h6-lead img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.h6-lead-scrim {
+  position: absolute;
+  inset: 0;
+  background: var(--scrim-hero);
+}
+
+.h6-lead-copy {
+  position: relative;
+  z-index: 2;
+  color: var(--color-surface);
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.h6-bento {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: 16px;
+}
+
+.h6-tile {
+  padding: 22px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  min-height: 242px;
+}
+
+.h6-tile-photo {
+  padding: 0;
+  overflow: hidden;
+  position: relative;
+}
+
+.h6-tile-photo img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: top;
+}
+
+.h6-tile-caption {
+  position: relative;
+  z-index: 2;
+  margin-top: auto;
+  padding: 14px;
+  background-color: var(--glass-bg-dark);
+  backdrop-filter: var(--glass-blur);
+  -webkit-backdrop-filter: var(--glass-blur);
+  color: var(--color-surface);
+}
+
+/* --------------------------------------------------------------------------
+   OPTION 7: Panoramic Newsroom Hero + Overlapping Glass Card
+   -------------------------------------------------------------------------- */
+.h7-stage {
+  border-radius: var(--radius-panel);
+  padding: 56px 36px 36px 36px;
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-rule);
+}
+
+.h7-top-copy {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 32px;
+  flex-wrap: wrap;
+  margin-bottom: 32px;
+}
+
+.h7-pano-wrap {
+  position: relative;
+}
+
+.h7-pano-img {
+  width: 100%;
+  aspect-ratio: 21 / 9;
+  object-fit: cover;
+  border-radius: var(--radius-card);
+  box-shadow: var(--shadow-card);
+}
+
+.h7-overlap-card {
+  position: absolute;
+  right: 24px;
+  bottom: 24px;
+  max-width: 340px;
+  width: 100%;
+  padding: 20px;
+}
+
+/* --------------------------------------------------------------------------
+   OPTION 8: Live Segmented Switcher Hero (Retail vs Hospital)
+   -------------------------------------------------------------------------- */
+.h8-stage {
+  border-radius: var(--radius-panel);
+  padding: 64px 32px 48px 32px;
+  text-align: center;
+  border: 1px solid var(--color-rule);
+  background: radial-gradient(circle at 15% 80%, var(--ambient-b), transparent 46%),
+    var(--color-paper);
+}
+
+.h8-segmented {
+  display: inline-flex;
+  padding: 5px;
+  border-radius: var(--radius-pill);
+  background-color: var(--color-paper-2);
+  border: 1px solid var(--color-rule);
+  gap: 4px;
+  margin: 24px auto 32px auto;
+}
+
+.h8-seg-btn {
+  padding: 10px 22px;
+  border-radius: var(--radius-pill);
+  border: 0;
+  background: transparent;
+  font-size: 0.88rem;
+  font-weight: 500;
+  color: var(--color-ink-2);
+  cursor: pointer;
+  transition: background-color var(--dur-fast) var(--ease-apple),
+    color var(--dur-fast) var(--ease-apple);
+}
+
+.h8-seg-btn.is-active {
+  background-color: var(--color-surface);
+  color: var(--color-ink);
+  box-shadow: var(--shadow-card);
+}
+
+.h8-preview-grid {
+  max-width: 960px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+  text-align: left;
+}
+
+.h8-card {
+  padding: 22px;
+}
+
+/* --------------------------------------------------------------------------
+   OPTION 9: Pharmacist Human Authority Split Hero
+   -------------------------------------------------------------------------- */
+.h9-stage {
+  border-radius: var(--radius-panel);
+  padding: 56px 40px;
+  background: radial-gradient(circle at 90% 20%, var(--ambient-a), transparent 42%),
+    var(--color-surface);
+  border: 1px solid var(--color-rule);
+}
+
+.h9-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr);
+  gap: 48px;
+  align-items: center;
+}
+
+.h9-portrait-card {
+  position: relative;
+  border-radius: var(--radius-panel);
+  overflow: hidden;
+  aspect-ratio: 4 / 4.4;
+  box-shadow: var(--shadow-lift);
+}
+
+.h9-portrait-card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: top center;
+}
+
+.h9-glass-badge {
+  position: absolute;
+  left: 16px;
+  right: 16px;
+  bottom: 16px;
+  padding: 16px;
+}
+
+/* --------------------------------------------------------------------------
+   OPTION 10: Dark Obsidian Pro Glass Hero
+   -------------------------------------------------------------------------- */
+.h10-stage {
+  position: relative;
+  border-radius: var(--radius-panel);
+  overflow: hidden;
+  padding: 68px 40px;
+  background: radial-gradient(circle at 18% 20%, rgba(0, 113, 227, 0.24), transparent 44%),
+    radial-gradient(circle at 82% 76%, rgba(16, 185, 129, 0.16), transparent 42%),
+    var(--color-obsidian);
+  color: var(--color-obsidian-ink);
+  box-shadow: var(--shadow-lift);
+}
+
+.h10-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr);
+  gap: 48px;
+  align-items: center;
+}
+
+.h10-table-glass {
+  padding: 24px;
+}
+
+.h10-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 12px 0;
+  border-bottom: 1px solid var(--color-rule-inverse);
+  font-size: 0.88rem;
+}
+
+.h10-row:last-child {
+  border-bottom: 0;
+}
+
+.h10-muted {
+  color: var(--color-obsidian-muted);
+  font-size: 0.78rem;
+}

@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact and location: Awadh MedCentre &amp; Pharmacy</title>
+  <meta name="description" content="Visit Awadh MedCentre and Pharmacy at Vibhuti Khand, Gomti Nagar, Lucknow. Contact the pharmacy counter or request a custom UP FSDA website." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="assets/js/tailwind-config.js"></script>
+
+  <link rel="stylesheet" href="assets/css/main.css" />
+  <link rel="stylesheet" href="assets/css/contact.css" />
+  <link rel="stylesheet" href="assets/css/media.css" />
+</head>
+<body>
+  <div id="site-header"></div>
+
+  <main>
+    <section class="page-hero">
+      <div class="site-container">
+        <div class="page-hero-grid">
+          <div data-reveal>
+            <nav class="breadcrumb" aria-label="Breadcrumb">
+              <a href="index.html">Overview</a>
+              <span aria-hidden="true">/</span>
+              <span>Contact</span>
+            </nav>
+            <h1 class="page-title">Reach the clinic or pharmacy</h1>
+            <p class="section-lead">Stock checks, OPD reception, and custom website inquiries across Uttar Pradesh.</p>
+          </div>
+
+          <div class="page-meta-box" data-reveal="scale">
+            <div class="text-xs text-muted mb-1">Emergency desk</div>
+            <div class="font-mono-data text-sm font-medium text-ink">+91 94150 00219</div>
+            <div class="font-mono-data text-xs text-muted mt-1">desk@awadhmedcentre-demo.in</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-band">
+      <div class="site-container">
+        <div class="contact-layout">
+          <div data-reveal>
+            <div class="contact-cards-stack">
+              <div class="contact-card-row">
+                <div class="contact-card-label">Licensed premises</div>
+                <p class="contact-card-value font-display">Plot 14, Vibhuti Khand, Gomti Nagar</p>
+                <p class="contact-card-note">Lucknow, Uttar Pradesh 226010</p>
+              </div>
+              <div class="contact-card-row">
+                <div class="contact-card-label">Pharmacy counter</div>
+                <p class="contact-card-value font-display">+91 522 408 2190</p>
+                <p class="contact-card-note">Daily, 08:00 to 23:00</p>
+              </div>
+              <div class="contact-card-row">
+                <div class="contact-card-label">Registered pharmacist</div>
+                <p class="contact-card-value font-display">Mr. Rajesh Kumar Verma</p>
+                <p class="contact-card-note">UPPC Reg. <code>UPPC/REG/2014/084712</code></p>
+              </div>
+              <div class="contact-card-row">
+                <div class="contact-card-label">Verification email</div>
+                <p class="contact-card-value font-display">desk@awadhmedcentre-demo.in</p>
+                <p class="contact-card-note">Direct desk for Drug Inspector requests</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="contact-form-card" data-reveal="scale">
+            <h2 class="font-display text-2xl text-ink mb-5">Send an inquiry</h2>
+
+            <form id="contactForm" class="form-stack">
+              <div class="form-grid-2">
+                <div>
+                  <label class="field-label" for="contactName">Name</label>
+                  <input class="field-input" type="text" id="contactName" required placeholder="Full name" />
+                </div>
+                <div>
+                  <label class="field-label" for="contactPhone">Phone</label>
+                  <input class="field-input" type="tel" id="contactPhone" required placeholder="+91 98XXXXXXXX" />
+                </div>
+              </div>
+
+              <div>
+                <label class="field-label" for="contactTopic">Topic</label>
+                <select class="field-select" id="contactTopic">
+                  <option value="Medicine stock availability">Medicine stock availability</option>
+                  <option value="UP FSDA website setup">UP FSDA website setup</option>
+                  <option value="Hospital PTR/PTC sync">Hospital PTR/PTC sync</option>
+                  <option value="OPD schedule">OPD schedule</option>
+                </select>
+              </div>
+
+              <div>
+                <label class="field-label" for="contactMsg">Message</label>
+                <textarea class="field-textarea" id="contactMsg" rows="4" required placeholder="City, clinic or pharmacy name, and question"></textarea>
+              </div>
+
+              <button class="btn btn-primary" type="submit">Send message</button>
+            </form>
+
+            <div class="form-feedback-box" id="contactFeedbackBox" role="status"></div>
+          </div>
+        </div>
+
+        <div class="map-frame-box" data-reveal>
+          <iframe
+            class="map-embed"
+            title="Google Map of Vibhuti Khand, Gomti Nagar, Lucknow"
+            loading="lazy"
+            allowfullscreen
+            referrerpolicy="no-referrer-when-downgrade"
+            src="https://maps.google.com/maps?q=Vibhuti%20Khand,%20Gomti%20Nagar,%20Lucknow,%20Uttar%20Pradesh%20226010&t=&z=15&ie=UTF8&iwloc=&output=embed"
+          ></iframe>
+          <div class="map-footer-bar">
+            <span class="text-sm text-ink-2">Plot 14, Vibhuti Khand, Gomti Nagar, Lucknow 226010</span>
+            <a
+              class="btn btn-outline btn-sm"
+              href="https://www.google.com/maps/search/?api=1&query=Vibhuti+Khand+Gomti+Nagar+Lucknow+226010"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Open in Google Maps
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer"></div>
+
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/layout.js"></script>
+  <script src="assets/js/main.js"></script>
+  <script src="assets/js/contact.js"></script>
+  <script src="assets/js/custom-select.js"></script>
+</body>
+</html>

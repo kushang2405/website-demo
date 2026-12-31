@@ -1,0 +1,263 @@
+/* ==========================================================================
+   COMPLIANCE & QR STANDEE PAGE STYLES (compliance.html) — Apple Monochrome
+   ========================================================================== */
+
+.licence-cards-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 24px;
+}
+
+.licence-card {
+  border-radius: var(--radius-card);
+  border: 1px solid var(--glass-border);
+  background-color: var(--glass-bg-strong);
+  backdrop-filter: var(--glass-blur);
+  -webkit-backdrop-filter: var(--glass-blur);
+  padding: 28px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  box-shadow: var(--shadow-card);
+}
+
+.licence-card-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding-bottom: 14px;
+  border-bottom: 1px solid var(--color-rule);
+}
+
+.licence-form-type {
+  font-size: 0.88rem;
+  font-weight: 600;
+  color: var(--color-ink);
+}
+
+.licence-number {
+  font-family: var(--font-outlier);
+  font-size: 1.12rem;
+  font-weight: 500;
+  color: var(--color-ink);
+  word-break: break-word;
+}
+
+.licence-meta-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: 16px;
+}
+
+.licence-meta-label {
+  font-size: 0.78rem;
+  color: var(--color-muted);
+}
+
+.licence-meta-val {
+  font-size: 0.9rem;
+  color: var(--color-ink);
+  font-weight: 500;
+  margin-top: 2px;
+}
+
+/* Pharmacist Spotlight */
+.pharmacist-spotlight {
+  display: grid;
+  grid-template-columns: minmax(0, 0.42fr) minmax(0, 0.58fr);
+  gap: 36px;
+  align-items: stretch;
+  border-radius: var(--radius-panel);
+  border: 1px solid var(--color-rule);
+  background-color: var(--color-surface);
+  padding: 20px;
+  box-shadow: var(--shadow-card);
+}
+
+.pharmacist-portrait-box {
+  border-radius: var(--radius-card);
+  min-height: 360px;
+}
+
+.pharmacist-portrait-box img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: top center;
+}
+
+.pharmacist-details-pane {
+  padding: 20px 24px 20px 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 20px;
+}
+
+.pharmacist-full-name {
+  font-size: clamp(1.75rem, 2.6vw, 2.3rem);
+  font-weight: 600;
+  color: var(--color-ink);
+}
+
+.credential-ledger {
+  border-top: 1px solid var(--color-rule);
+  border-bottom: 1px solid var(--color-rule);
+}
+
+.credential-row {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 13px 0;
+  border-bottom: 1px solid var(--color-rule);
+  font-size: 0.9rem;
+}
+
+.credential-row:last-child {
+  border-bottom: 0;
+}
+
+.credential-key {
+  color: var(--color-muted);
+  font-size: 0.84rem;
+}
+
+.credential-val {
+  color: var(--color-ink);
+  font-weight: 500;
+  text-align: right;
+}
+
+/* Printable Counter QR Standee */
+.standee-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 0.95fr) minmax(0, 1.05fr);
+  gap: 48px;
+  align-items: center;
+}
+
+.standee-card {
+  border-radius: var(--radius-panel);
+  border: 1.5px solid var(--color-ink);
+  background-color: var(--color-surface);
+  padding: 32px;
+  text-align: center;
+  box-shadow: var(--shadow-lift);
+}
+
+.standee-band {
+  background-color: var(--color-ink);
+  color: var(--color-surface);
+  padding: 10px 16px;
+  border-radius: var(--radius-pill);
+  font-size: 0.82rem;
+  font-weight: 500;
+  margin-bottom: 22px;
+}
+
+.standee-title {
+  font-size: 1.55rem;
+  font-weight: 600;
+  color: var(--color-ink);
+  margin-bottom: 4px;
+}
+
+.standee-subtitle {
+  font-size: 0.88rem;
+  color: var(--color-ink-2);
+  margin: 0 0 22px 0;
+}
+
+.standee-qr-frame {
+  width: 204px;
+  height: 204px;
+  margin: 0 auto 18px auto;
+  padding: 14px;
+  border-radius: var(--radius-card);
+  border: 1px solid var(--color-rule-strong);
+  background-color: var(--color-surface);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.standee-qr-frame canvas,
+.standee-qr-frame svg {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+.standee-url {
+  font-family: var(--font-outlier);
+  font-size: 0.78rem;
+  color: var(--color-ink-2);
+  word-break: break-all;
+  margin-bottom: 18px;
+}
+
+.standee-meta-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: 14px;
+  border-top: 1px solid var(--color-rule);
+  padding-top: 18px;
+  text-align: left;
+}
+
+.standee-meta-label {
+  font-size: 0.76rem;
+  color: var(--color-muted);
+}
+
+.standee-meta-val {
+  font-family: var(--font-outlier);
+  font-size: 0.8rem;
+  color: var(--color-ink);
+  margin-top: 2px;
+}
+
+.standee-actions {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-top: 24px;
+}
+
+/* Compliance Checklist */
+.checklist-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 24px;
+}
+
+.checklist-item {
+  border-radius: var(--radius-card);
+  border: 1px solid var(--color-rule);
+  background-color: var(--color-paper);
+  padding: 24px;
+  box-shadow: var(--shadow-card);
+}
+
+.checklist-item-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 14px;
+}
+
+.checklist-title {
+  font-size: 1.06rem;
+  font-weight: 600;
+  color: var(--color-ink);
+  margin-bottom: 6px;
+}
+
+.checklist-desc {
+  font-size: 0.88rem;
+  line-height: 1.54;
+  color: var(--color-ink-2);
+  margin: 0;
+}

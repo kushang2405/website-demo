@@ -1,0 +1,435 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Awadh MedCentre &amp; Pharmacy — UP FSDA Compliant Clinic &amp; Pharmacy Portal</title>
+  <meta name="description" content="Public login-free disclosure portal for Awadh MedCentre and Pharmacy, Lucknow under UP FSDA Circular FSDA/OC/2026-27/3208. View licences, pharmacist details, weekly stock, PTR/PTC pricing, and book OPD appointments." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="assets/js/tailwind-config.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/qrcode-generator@1.4.4/qrcode.min.js" defer></script>
+
+  <link rel="stylesheet" href="assets/css/main.css" />
+  <link rel="stylesheet" href="assets/css/home.css" />
+  <link rel="stylesheet" href="assets/css/media.css" />
+</head>
+<body>
+  <div id="site-header"></div>
+
+  <main>
+    <!-- 1. Full-Bleed Edge-to-Edge Apple Glass Hero -->
+    <section class="hero-home-wrap">
+      <div class="h1-stage">
+        <img class="h1-bg-img" src="assets/images/hero-pharmacy.jpg" alt="Awadh MedCentre and Pharmacy interior in Lucknow" />
+        <div class="h1-scrim"></div>
+        <div class="site-container h1-inner">
+          <div class="h1-bottom">
+            <div class="h1-copy">
+              <h1 class="hero-main-title">Clarity at every pharmacy counter.</h1>
+              <p class="hero-main-sub">Verified drug licences, live weekly medicine stock, and hospital PTR/PTC pricing built for Uttar Pradesh clinics and pharmacies under Circular FSDA/OC/2026-27/3208.</p>
+              <div class="hero-actions">
+                <a class="btn btn-inverse" href="stock.html">Browse weekly stock</a>
+                <a class="btn btn-glass-light" href="compliance.html">View licence record</a>
+              </div>
+            </div>
+
+            <div class="h1-dock">
+              <div class="h1-dock-cell">
+                <div class="h1-dock-key">Drug licence (Form 20)</div>
+                <div class="h1-dock-val">UP-LKO-20-2026-04819</div>
+              </div>
+              <div class="h1-dock-cell">
+                <div class="h1-dock-key">Registered pharmacist</div>
+                <div class="h1-dock-val">UPPC/REG/2014/084712</div>
+              </div>
+              <div class="h1-dock-cell">
+                <div class="h1-dock-key">Last stock sync</div>
+                <div class="h1-dock-val">24 Dec 2026, 08:30 IST</div>
+              </div>
+              <div class="h1-dock-cell">
+                <div class="h1-dock-key">OPD &amp; pharmacy desk</div>
+                <div class="h1-dock-val">Open daily till 23:00</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. Trust & Compliance Glass Metrics -->
+    <section class="section-band-compact surface-paper">
+      <div class="site-container">
+        <div class="stats-glass-strip" data-reveal>
+          <div class="glass-panel stat-glass-card">
+            <div class="stat-num">18+</div>
+            <div class="stat-label">Sample listed medicines</div>
+            <div class="stat-sub">Synced weekly in CSV &amp; web table</div>
+          </div>
+          <div class="glass-panel stat-glass-card delay-1">
+            <div class="stat-num">100%</div>
+            <div class="stat-label">PTR &amp; PTC disclosed</div>
+            <div class="stat-sub">Purchase cost beside patient price</div>
+          </div>
+          <div class="glass-panel stat-glass-card delay-2">
+            <div class="stat-num">4</div>
+            <div class="stat-label">Active state permits</div>
+            <div class="stat-sub">Form 20, 21, IPD wing &amp; UPCEA</div>
+          </div>
+          <div class="glass-panel stat-glass-card delay-3">
+            <div class="stat-num">0 sec</div>
+            <div class="stat-label">Login or OTP friction</div>
+            <div class="stat-sub">Instant scan for patients &amp; inspectors</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Retail Store vs Hospital Pharmacy Comparison -->
+    <section class="section-band ambient-band">
+      <div class="site-container">
+        <div class="section-head-split" data-reveal>
+          <div class="section-head-copy">
+            <span class="section-kicker">Compliance Coverage</span>
+            <h2 class="section-heading">Built for both retail chemists and hospital pharmacies.</h2>
+            <p class="section-lead">Standalone consultation-only clinics are exempt from the UP FSDA circular, while every licensed retail counter and hospital wing is covered.</p>
+          </div>
+          <a class="link-apple" href="compliance.html">Inspect statutory sheet</a>
+        </div>
+
+        <div class="compare-grid">
+          <div class="glass-panel compare-card" data-reveal>
+            <div>
+              <span class="status-badge status-ok mb-3">Retail medical stores</span>
+              <h3 class="text-2xl font-semibold text-ink mb-2">Essential compliance package</h3>
+              <p class="text-sm text-ink-2 m-0">Everything required for neighborhood chemists and clinic-attached retail counters to stay inspection ready.</p>
+            </div>
+            <ul class="compare-list">
+              <li><span class="compare-check">✓</span><span>Firm name, licence holder name, and exact licensed premises address</span></li>
+              <li><span class="compare-check">✓</span><span>Active Form 20 &amp; Form 21 Drug Licence numbers with validity dates</span></li>
+              <li><span class="compare-check">✓</span><span>Registered pharmacist photograph, B.Pharm degree, and UPPC number</span></li>
+              <li><span class="compare-check">✓</span><span>Weekly medicine stock list refreshed every 7 days via simple CSV upload</span></li>
+              <li><span class="compare-check">✓</span><span>Printable A5 billing counter QR code standee linking without login</span></li>
+            </ul>
+            <a class="btn btn-outline" href="compliance.html">Preview retail disclosures</a>
+          </div>
+
+          <div class="glass-panel-strong compare-card delay-1" data-reveal>
+            <div>
+              <span class="status-badge status-ok mb-3">Hospital &amp; IPD pharmacies</span>
+              <h3 class="text-2xl font-semibold text-ink mb-2">Full PTR / PTC transparency suite</h3>
+              <p class="text-sm text-ink-2 m-0">Adds institutional procurement transparency and ERP-ready tables for hospitals, nursing homes, and multi-speciality clinics.</p>
+            </div>
+            <ul class="compare-list">
+              <li><span class="compare-check">✓</span><span>Everything in the Essential compliance package included</span></li>
+              <li><span class="compare-check">✓</span><span>Manufacturer name, brand name, and exact generic molecule composition</span></li>
+              <li><span class="compare-check">✓</span><span>Side-by-side PTR (Price to Retailer) and PTC (Price to Consumer) columns</span></li>
+              <li><span class="compare-check">✓</span><span>Printed MRP comparison percentage for critical-care injectables</span></li>
+              <li><span class="compare-check">✓</span><span>Dedicated OPD directory, doctor UPMC profiles, and online slot requests</span></li>
+            </ul>
+            <a class="btn btn-primary" href="stock.html">Open PTR / PTC ledger</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Live PTR/PTC Pricing Transparency Ledger -->
+    <section class="section-band surface-white">
+      <div class="site-container">
+        <div class="section-head-split" data-reveal>
+          <div class="section-head-copy">
+            <span class="section-kicker">Pricing Transparency</span>
+            <h2 class="section-heading">Sample PTR vs. PTC disclosure table.</h2>
+            <p class="section-lead">Patients and inspectors can compare procurement cost, patient selling price, and printed MRP clearly before purchase.</p>
+          </div>
+          <a class="btn btn-outline" href="stock.html">Search all 18 formulations</a>
+        </div>
+
+        <div data-reveal>
+          <div class="data-table-wrap">
+            <table class="data-table">
+              <thead>
+                <tr>
+                  <th>Brand and generic</th>
+                  <th>Manufacturer</th>
+                  <th class="col-num">PTR (₹)</th>
+                  <th class="col-num">PTC (₹)</th>
+                  <th class="col-num">MRP (₹)</th>
+                  <th>Availability</th>
+                </tr>
+              </thead>
+              <tbody id="homePreviewTableBody"></tbody>
+            </table>
+          </div>
+          <div class="table-note-bar">
+            <span>Public disclosure norm under UP FSDA Circular 3208; not a price-cap notification. Existing DPCO rules still govern scheduled drugs.</span>
+            <span class="font-mono-data">Synced: 24 Dec 2026, 08:30 IST</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Three-Step Compliance Flow -->
+    <section class="section-band ambient-band">
+      <div class="site-container">
+        <div class="section-head-split" data-reveal>
+          <div class="section-head-copy">
+            <span class="section-kicker">How It Works</span>
+            <h2 class="section-heading">From setup to inspection ready in three steps.</h2>
+          </div>
+        </div>
+
+        <div class="steps-grid">
+          <article class="glass-panel step-card" data-reveal>
+            <span class="step-index">1</span>
+            <h3 class="text-xl font-semibold text-ink">Share store licences &amp; photo</h3>
+            <p class="text-sm text-ink-2 m-0 leading-relaxed">Send Form 20/21 numbers, licence holder details, shop address, and your registered pharmacist portrait with UPPC number. We configure your branded portal in under 48 hours.</p>
+          </article>
+
+          <article class="glass-panel step-card delay-1" data-reveal>
+            <span class="step-index">2</span>
+            <h3 class="text-xl font-semibold text-ink">Sync weekly stock in two minutes</h3>
+            <p class="text-sm text-ink-2 m-0 leading-relaxed">Export your weekly inventory sheet as CSV or Excel from your billing/ERP software. The public table updates availability, PTR, PTC, and MRP cleanly without manual web edits.</p>
+          </article>
+
+          <article class="glass-panel step-card delay-2" data-reveal>
+            <span class="step-index">3</span>
+            <h3 class="text-xl font-semibold text-ink">Print and display counter QR</h3>
+            <p class="text-sm text-ink-2 m-0 leading-relaxed">Print the built-in A5 counter standee straight from the Compliance page and place it beside your billing counter so visitors and inspectors scan with zero login.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. Registered Pharmacist & Integrated Clinic Lounge -->
+    <section class="section-band surface-white">
+      <div class="site-container">
+        <div class="split-band-grid">
+          <div class="split-photo-frame" data-reveal>
+            <img src="assets/images/clinic-lounge.jpg" alt="Awadh MedCentre reception and outpatient lounge" />
+          </div>
+
+          <div class="delay-1" data-reveal>
+            <span class="section-kicker">Supervised Every Shift</span>
+            <h2 class="section-heading mb-4">Calm outpatient care backed by accountable pharmacy practice.</h2>
+            <p class="section-lead">Every dispensing shift in our Gomti Nagar facility is supervised by a qualified Uttar Pradesh Pharmacy Council registered pharmacist, with evening backup coverage documented publicly.</p>
+
+            <div class="glass-panel pharmacist-card">
+              <div class="pharmacist-thumb">
+                <img src="assets/images/pharmacist-portrait.jpg" alt="Mr. Rajesh Kumar Verma, Registered Pharmacist" />
+              </div>
+              <div>
+                <div class="text-base font-semibold text-ink">Mr. Rajesh Kumar Verma</div>
+                <div class="font-mono-data text-xs text-accent mt-1">UPPC/REG/2014/084712</div>
+                <div class="text-xs text-muted mt-1">B.Pharm (AKTU Lucknow) · Mon to Sat, 09:00 to 19:00</div>
+              </div>
+            </div>
+
+            <div class="hero-actions">
+              <a class="btn btn-primary" href="compliance.html#pharmacist-record">View pharmacist record</a>
+              <a class="link-apple" href="contact.html">Directions &amp; hours</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. Clinic & Pharmacy Standards Grid -->
+    <section class="section-band surface-paper">
+      <div class="site-container">
+        <div class="section-head-split" data-reveal>
+          <div class="section-head-copy">
+            <span class="section-kicker">Pharmacy Standards</span>
+            <h2 class="section-heading">Operational quality you can show patients.</h2>
+          </div>
+        </div>
+
+        <div class="facilities-grid">
+          <div class="glass-panel facility-card" data-reveal>
+            <h3 class="text-lg font-semibold text-ink mb-2">Cold-chain biologics storage</h3>
+            <p class="text-sm text-ink-2 m-0 leading-relaxed">Insulin, vaccines, and temperature-sensitive injectables stored in calibrated 2°C to 8°C refrigeration with daily temperature logs.</p>
+          </div>
+          <div class="glass-panel facility-card delay-1" data-reveal>
+            <h3 class="text-lg font-semibold text-ink mb-2">Direct manufacturer sourcing</h3>
+            <p class="text-sm text-ink-2 m-0 leading-relaxed">Medicines procured exclusively through GST-invoiced authorized stockists with full batch and expiry traceability.</p>
+          </div>
+          <div class="glass-panel facility-card delay-2" data-reveal>
+            <h3 class="text-lg font-semibold text-ink mb-2">Itemized patient billing</h3>
+            <p class="text-sm text-ink-2 m-0 leading-relaxed">Every invoice lists brand, generic composition, batch number, expiry date, HSN, and exact selling price matching our public portal.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. Dark Obsidian QR Standee Section -->
+    <section class="section-band surface-obsidian">
+      <div class="site-container">
+        <div class="qr-glass-grid">
+          <div data-reveal>
+            <span class="section-kicker">Counter Display Mandate</span>
+            <h2 class="section-heading section-heading-inverse mb-4">Print-ready QR standee for your billing counter.</h2>
+            <p class="section-lead section-lead-inverse mb-7">Having a website online alone is not enough under UP FSDA rules. The URL and a scannable QR code must sit visibly at your dispensing counter for immediate mobile verification by patients and inspectors.</p>
+            <div class="hero-actions">
+              <a class="btn btn-inverse" href="compliance.html#qr-standee">Open printable A5 standee</a>
+              <a class="btn btn-inverse-outline" href="stock.html">Export sample CSV</a>
+            </div>
+          </div>
+
+          <div class="qr-preview-card delay-1" data-reveal="scale">
+            <div class="qr-box-frame" id="homeQrCode"></div>
+            <div>
+              <div class="text-xs font-semibold text-accent mb-1">Scan to verify</div>
+              <h3 class="text-xl font-semibold text-ink mb-2">Public FSDA disclosure sheet</h3>
+              <p class="text-sm text-ink-2 m-0 mb-3">Opens active drug licences, pharmacist photo, weekly stock, and PTR/PTC pricing instantly.</p>
+              <span class="font-mono-data text-xs text-muted">DL: UP-LKO-20-2026-04819</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 9. Doctors & OPD Faculty -->
+    <section class="section-band surface-white">
+      <div class="site-container">
+        <div class="section-head-split" data-reveal>
+          <div class="section-head-copy">
+            <span class="section-kicker">Clinical Faculty</span>
+            <h2 class="section-heading">Senior physicians with verified OPD hours.</h2>
+          </div>
+          <a class="link-apple" href="doctors.html">All doctors &amp; booking</a>
+        </div>
+
+        <div class="doctors-grid">
+          <article class="doctor-card" data-reveal>
+            <div class="doctor-photo-wrap editorial-media">
+              <img src="assets/images/doctor-female.jpg" alt="Dr. Meera Tiwari" />
+            </div>
+            <div class="doctor-card-body">
+              <span class="text-xs font-semibold text-accent">Internal medicine</span>
+              <h3 class="text-xl font-semibold text-ink">Dr. Meera Tiwari</h3>
+              <p class="text-sm text-ink-2 m-0">MBBS, MD (KGMU Lucknow) · UPMC 62814</p>
+              <div class="doctor-card-foot"><span>Mon to Sat, 10:00</span><span>₹600</span></div>
+            </div>
+          </article>
+
+          <article class="doctor-card delay-1" data-reveal>
+            <div class="doctor-photo-wrap editorial-media">
+              <img src="assets/images/doctor-male.jpg" alt="Dr. Arvind Malhotra" />
+            </div>
+            <div class="doctor-card-body">
+              <span class="text-xs font-semibold text-accent">Cardiology</span>
+              <h3 class="text-xl font-semibold text-ink">Dr. Arvind Malhotra</h3>
+              <p class="text-sm text-ink-2 m-0">MBBS, MD, DM (SGPGI Lucknow) · UPMC 49102</p>
+              <div class="doctor-card-foot"><span>Mon, Wed, Fri</span><span>₹900</span></div>
+            </div>
+          </article>
+
+          <article class="doctor-card delay-2" data-reveal>
+            <div class="doctor-photo-wrap editorial-media">
+              <img src="assets/images/doctor-third.jpg" alt="Dr. Vivek Srivastava" />
+            </div>
+            <div class="doctor-card-body">
+              <span class="text-xs font-semibold text-accent">Diabetology</span>
+              <h3 class="text-xl font-semibold text-ink">Dr. Vivek Srivastava</h3>
+              <p class="text-sm text-ink-2 m-0">MBBS, DNB (Family Medicine) · UPMC 78451</p>
+              <div class="doctor-card-foot"><span>Tue to Sun, 11:00</span><span>₹550</span></div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 10. UP City Coverage Strip -->
+    <section class="section-band-compact ambient-band">
+      <div class="site-container">
+        <div class="section-head-split" data-reveal>
+          <div class="section-head-copy">
+            <span class="section-kicker">Statewide Deployment</span>
+            <h2 class="section-heading">Ready to white-label across Uttar Pradesh.</h2>
+            <p class="section-lead">Adapt this exact demo for any clinic, hospital, or medical store in Tier 1 and Tier 2 UP cities within 48 hours.</p>
+          </div>
+        </div>
+
+        <div class="cities-grid" data-reveal>
+          <div class="glass-panel city-pill-card"><div class="city-name">Lucknow</div><div class="city-tier">HQ &amp; FSDA Hub</div></div>
+          <div class="glass-panel city-pill-card"><div class="city-name">Noida</div><div class="city-tier">Gautam Buddh Nagar</div></div>
+          <div class="glass-panel city-pill-card"><div class="city-name">Ghaziabad</div><div class="city-tier">UP-NCR Belt</div></div>
+          <div class="glass-panel city-pill-card"><div class="city-name">Kanpur</div><div class="city-tier">Retail &amp; Wholesale</div></div>
+          <div class="glass-panel city-pill-card"><div class="city-name">Varanasi</div><div class="city-tier">Eastern UP Hub</div></div>
+          <div class="glass-panel city-pill-card"><div class="city-name">Prayagraj</div><div class="city-tier">Hospital Cluster</div></div>
+          <div class="glass-panel city-pill-card"><div class="city-name">Agra</div><div class="city-tier">Pharma Distribution</div></div>
+          <div class="glass-panel city-pill-card"><div class="city-name">Gorakhpur</div><div class="city-tier">Purvanchal Hub</div></div>
+          <div class="glass-panel city-pill-card"><div class="city-name">Meerut</div><div class="city-tier">Western UP Hub</div></div>
+          <div class="glass-panel city-pill-card"><div class="city-name">Bareilly</div><div class="city-tier">Rohilkhand Hub</div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 11. Expanded FAQ -->
+    <section class="section-band surface-white">
+      <div class="site-container">
+        <div class="faq-layout">
+          <div data-reveal>
+            <span class="section-kicker">Frequently Asked</span>
+            <h2 class="section-heading mb-4">Clear answers on UP FSDA rules.</h2>
+            <p class="section-lead">Helpful both for visiting patients verifying store credentials and for owners evaluating how quickly this portal goes live.</p>
+          </div>
+
+          <div class="faq-list" data-reveal>
+            <div class="faq-item">
+              <button class="faq-trigger" type="button" aria-expanded="false"><span>Does a standalone consultation-only clinic need this website?</span><span class="faq-plus" aria-hidden="true">+</span></button>
+              <div class="faq-panel"><div class="faq-panel-inner">No. UP FSDA Circular FSDA/OC/2026-27/3208 applies specifically to retail medical stores, hospital-attached pharmacies, and clinic-attached pharmacy counters holding commercial drug sales licences. Standalone consultation-only clinics without a drug licence are not covered.</div></div>
+            </div>
+            <div class="faq-item">
+              <button class="faq-trigger" type="button" aria-expanded="false"><span>What details must appear on the public website?</span><span class="faq-plus" aria-hidden="true">+</span></button>
+              <div class="faq-panel"><div class="faq-panel-inner">Store name, exact premises address, licence holder name and address, valid Drug Licence numbers (Form 20/21), appointed registered pharmacist photograph with UPPC registration number, and medicine stock updated weekly. Hospital pharmacies also disclose manufacturer, generic name, PTR, and PTC/MRP.</div></div>
+            </div>
+            <div class="faq-item">
+              <button class="faq-trigger" type="button" aria-expanded="false"><span>How often must medicine stock be refreshed?</span><span class="faq-plus" aria-hidden="true">+</span></button>
+              <div class="faq-panel"><div class="faq-panel-inner">At least once every 7 days. Our system supports simple Excel/CSV exports straight from billing/ERP software so staff can refresh the public portal in under two minutes.</div></div>
+            </div>
+            <div class="faq-item">
+              <button class="faq-trigger" type="button" aria-expanded="false"><span>Does publishing PTR and PTC cap medicine margins?</span><span class="faq-plus" aria-hidden="true">+</span></button>
+              <div class="faq-panel"><div class="faq-panel-inner">No. Regulators clarified that publishing PTR (Price to Retailer) beside PTC (Price to Consumer) and printed MRP is a public transparency requirement rather than a new margin-cap order. Existing DPCO norms continue to apply.</div></div>
+            </div>
+            <div class="faq-item">
+              <button class="faq-trigger" type="button" aria-expanded="false"><span>Why is a physical QR standee mandatory at the counter?</span><span class="faq-plus" aria-hidden="true">+</span></button>
+              <div class="faq-panel"><div class="faq-panel-inner">Customers and visiting Drug Inspectors must be able to scan the URL directly at the billing counter on their mobile phone with zero login, OTP, or app installation required.</div></div>
+            </div>
+            <div class="faq-item">
+              <button class="faq-trigger" type="button" aria-expanded="false"><span>Can I customize colors, logo, and data for my own brand?</span><span class="faq-plus" aria-hidden="true">+</span></button>
+              <div class="faq-panel"><div class="faq-panel-inner">Yes. Every color across all pages is controlled by CSS <code>:root</code> custom properties in <code>main.css</code>, and all clinic, licence, and medicine data lives in a single file (<code>data.js</code>).</div></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Closing Glass CTA -->
+    <section class="section-band-compact ambient-band">
+      <div class="site-container">
+        <div class="glass-panel-strong cta-glass-box" data-reveal>
+          <div>
+            <h2 class="section-heading">Ready to launch for your clinic or pharmacy?</h2>
+            <p class="section-lead mt-2">Get your UP FSDA compliant portal and printable counter QR standee configured in 48 hours.</p>
+          </div>
+          <div class="cta-band-actions">
+            <a class="btn btn-primary" href="contact.html">Request setup</a>
+            <a class="btn btn-outline" href="compliance.html">Inspect compliance sheet</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer"></div>
+
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/layout.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

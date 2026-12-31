@@ -1,0 +1,239 @@
+/* ==========================================================================
+   AWADH MEDCENTRE & PHARMACY — CONSOLIDATED RESPONSIVE RULES (media.css)
+   All responsive breakpoints & print styles in one place.
+   ========================================================================== */
+
+@media (max-width: 1120px) {
+  .desktop-nav,
+  .header-cta-desktop {
+    display: none;
+  }
+
+  .mobile-menu-btn {
+    display: inline-flex;
+  }
+
+  .hero-split-grid,
+  .h3-grid,
+  .h4-inner,
+  .h6-grid,
+  .h9-grid,
+  .h10-grid,
+  .split-band-grid,
+  .qr-glass-grid,
+  .steps-grid,
+  .compare-grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 28px;
+  }
+
+  .footer-grid {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    gap: 32px;
+  }
+
+  .h1-dock {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  }
+
+  .facilities-grid {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  }
+}
+
+@media (max-width: 860px) {
+  .site-container {
+    padding-left: 20px;
+    padding-right: 20px;
+  }
+
+  .section-band {
+    padding-top: 64px;
+    padding-bottom: 64px;
+  }
+
+  .page-hero-grid,
+  .doctors-grid,
+  .doctors-full-grid,
+  .faq-layout,
+  .standee-layout,
+  .pharmacist-spotlight,
+  .booking-layout,
+  .contact-layout,
+  .licence-cards-grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 24px;
+  }
+
+  .stock-summary-strip,
+  .checklist-grid {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  }
+
+  .stock-toolbar {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  }
+
+  .stock-search-wrap {
+    grid-column: 1 / -1;
+  }
+
+  .stats-glass-strip {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  }
+
+  .h7-overlap-card {
+    position: static;
+    margin-top: 16px;
+    max-width: 100%;
+  }
+
+  .picker-bar {
+    flex-wrap: wrap;
+    border-radius: var(--radius-card);
+    padding: 10px;
+  }
+}
+
+@media (max-width: 640px) {
+  :root {
+    --header-height: 56px;
+  }
+
+  .site-container {
+    padding-left: 16px;
+    padding-right: 16px;
+  }
+
+  .section-band {
+    padding-top: 48px;
+    padding-bottom: 48px;
+  }
+
+  .section-band-compact {
+    padding-top: 40px;
+    padding-bottom: 40px;
+  }
+
+  .h1-dock,
+  .h6-bento,
+  .facilities-grid,
+  .stats-glass-strip,
+  .stock-summary-strip,
+  .checklist-grid,
+  .stock-toolbar,
+  .form-grid-2,
+  .footer-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .h2-window-rows {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .hero-actions {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .hero-actions .btn {
+    width: 100%;
+  }
+
+  .h1-stage {
+    min-height: 82vh;
+    padding-top: 48px;
+    padding-bottom: 24px;
+  }
+
+  .h1-bottom {
+    gap: 20px;
+  }
+
+  .h4-inner {
+    padding: 24px;
+  }
+
+  .qr-preview-card {
+    grid-template-columns: minmax(0, 1fr);
+    justify-items: start;
+  }
+
+  .cities-grid {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  }
+
+  .footer-bottom {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .section-head-split {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 16px;
+  }
+
+  .standee-card {
+    padding: 20px;
+  }
+
+  .standee-meta-grid,
+  .offcanvas-foot {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .cta-band-actions {
+    flex-direction: column;
+    width: 100%;
+  }
+
+  .cta-band-actions .btn {
+    width: 100%;
+  }
+
+  .site-toast {
+    left: 16px;
+    right: 16px;
+    bottom: 16px;
+  }
+
+  .h5-results {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .h8-preview-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+/* Print Rules — Dedicated Printable A5 Counter QR Standee */
+@media print {
+  .site-header-wrap,
+  .site-footer,
+  .offcanvas-backdrop,
+  .offcanvas-drawer,
+  .no-print,
+  .page-hero,
+  .picker-wrap {
+    display: none;
+  }
+
+  body,
+  .section-band {
+    background-color: var(--color-surface);
+    padding: 0;
+  }
+
+  .standee-print-target {
+    display: block;
+    width: 100%;
+    max-width: 148mm;
+    margin: 0 auto;
+  }
+
+  .standee-card {
+    border: 2px solid var(--color-ink);
+    box-shadow: none;
+  }
+}

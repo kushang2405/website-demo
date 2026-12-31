@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Doctors and OPD booking: Awadh MedCentre &amp; Pharmacy</title>
+  <meta name="description" content="Consult physicians at Awadh MedCentre, Lucknow. Filter by specialty, view UPMC registration numbers, and request an OPD slot." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="assets/js/tailwind-config.js"></script>
+
+  <link rel="stylesheet" href="assets/css/main.css" />
+  <link rel="stylesheet" href="assets/css/doctors.css" />
+  <link rel="stylesheet" href="assets/css/media.css" />
+</head>
+<body>
+  <div id="site-header"></div>
+
+  <main>
+    <section class="page-hero">
+      <div class="site-container">
+        <div class="page-hero-grid">
+          <div data-reveal>
+            <nav class="breadcrumb" aria-label="Breadcrumb">
+              <a href="index.html">Overview</a>
+              <span aria-hidden="true">/</span>
+              <span>Doctors</span>
+            </nav>
+            <h1 class="page-title">Doctors and OPD booking</h1>
+            <p class="section-lead">Verified UPMC registration numbers, consultation fees, and online slot requests.</p>
+          </div>
+
+          <div class="page-meta-box" data-reveal="scale">
+            <div class="text-xs text-muted mb-1">OPD hours</div>
+            <div class="font-mono-data text-sm font-medium text-ink">Mon to Sat, 09:30 to 19:30</div>
+            <div class="text-xs text-muted mt-1">Sunday: Diabetology and pharmacy open</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-band">
+      <div class="site-container">
+        <div class="specialty-filter-bar" role="tablist" aria-label="Filter doctors by specialty" data-reveal>
+          <button class="filter-pill is-active" type="button" data-doc-filter="all">All specialties</button>
+          <button class="filter-pill" type="button" data-doc-filter="medicine">Internal medicine</button>
+          <button class="filter-pill" type="button" data-doc-filter="cardiology">Cardiology</button>
+          <button class="filter-pill" type="button" data-doc-filter="diabetology">Diabetology</button>
+        </div>
+
+        <div class="doctors-full-grid">
+          <article class="doc-card" data-doc-specialty="medicine" data-reveal>
+            <div class="doc-photo-box editorial-media">
+              <img src="assets/images/doctor-female.jpg" alt="Dr. Meera Tiwari" />
+            </div>
+            <div class="doc-body">
+              <span class="doc-specialty">Internal medicine</span>
+              <h2 class="doc-name">Dr. Meera Tiwari</h2>
+              <p class="doc-qual">MBBS, MD (Internal Medicine), KGMU Lucknow</p>
+              <p class="doc-reg">UPMC Reg. 62814</p>
+              <div class="doc-meta-foot">
+                <span class="doc-slot">Mon to Sat, ₹600</span>
+                <button class="btn btn-outline btn-sm" type="button" data-select-doctor="Dr. Meera Tiwari (Internal Medicine)">
+                  Book slot
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article class="doc-card delay-1" data-doc-specialty="cardiology" data-reveal>
+            <div class="doc-photo-box editorial-media">
+              <img src="assets/images/doctor-male.jpg" alt="Dr. Arvind Malhotra" />
+            </div>
+            <div class="doc-body">
+              <span class="doc-specialty">Cardiology</span>
+              <h2 class="doc-name">Dr. Arvind Malhotra</h2>
+              <p class="doc-qual">MBBS, MD, DM (Cardiology), SGPGI Lucknow</p>
+              <p class="doc-reg">UPMC Reg. 49102</p>
+              <div class="doc-meta-foot">
+                <span class="doc-slot">Mon, Wed, Fri, ₹900</span>
+                <button class="btn btn-outline btn-sm" type="button" data-select-doctor="Dr. Arvind Malhotra (Cardiology)">
+                  Book slot
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article class="doc-card delay-2" data-doc-specialty="diabetology" data-reveal>
+            <div class="doc-photo-box editorial-media">
+              <img src="assets/images/doctor-third.jpg" alt="Dr. Vivek Srivastava" />
+            </div>
+            <div class="doc-body">
+              <span class="doc-specialty">Diabetology</span>
+              <h2 class="doc-name">Dr. Vivek Srivastava</h2>
+              <p class="doc-qual">MBBS, DNB (Family Medicine)</p>
+              <p class="doc-reg">UPMC Reg. 78451</p>
+              <div class="doc-meta-foot">
+                <span class="doc-slot">Tue to Sun, ₹550</span>
+                <button class="btn btn-outline btn-sm" type="button" data-select-doctor="Dr. Vivek Srivastava (Diabetology)">
+                  Book slot
+                </button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-band surface-white" id="book-appointment">
+      <div class="site-container">
+        <div class="booking-layout">
+          <div data-reveal>
+            <h2 class="section-heading mb-4">Request an appointment</h2>
+            <p class="section-lead mb-6">Patients move straight from checking licences to booking an OPD slot.</p>
+
+            <div class="opd-info-box">
+              <div class="opd-row">
+                <span class="text-muted">Dr. Meera Tiwari</span>
+                <span class="font-mono-data text-xs">Mon to Sat, 10:00 to 14:00</span>
+              </div>
+              <div class="opd-row">
+                <span class="text-muted">Dr. Arvind Malhotra</span>
+                <span class="font-mono-data text-xs">Mon, Wed, Fri, 16:00 to 19:30</span>
+              </div>
+              <div class="opd-row">
+                <span class="text-muted">Dr. Vivek Srivastava</span>
+                <span class="font-mono-data text-xs">Tue to Sun, 11:00 to 17:00</span>
+              </div>
+              <div class="opd-row">
+                <span class="text-muted">Emergency line</span>
+                <span class="font-mono-data text-xs text-accent-deep">+91 94150 00219</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="booking-form-card" data-reveal="scale">
+            <form id="appointmentForm" class="form-stack">
+              <div class="form-grid-2">
+                <div>
+                  <label class="field-label" for="bookName">Patient name</label>
+                  <input class="field-input" type="text" id="bookName" required placeholder="Rohit Mishra" />
+                </div>
+                <div>
+                  <label class="field-label" for="bookPhone">Mobile number</label>
+                  <input class="field-input" type="tel" id="bookPhone" required placeholder="+91 98XXXXXXXX" />
+                </div>
+              </div>
+
+              <div>
+                <label class="field-label" for="bookDoctor">Doctor</label>
+                <select class="field-select" id="bookDoctor">
+                  <option value="Dr. Meera Tiwari (Internal Medicine)">Dr. Meera Tiwari (Internal medicine, ₹600)</option>
+                  <option value="Dr. Arvind Malhotra (Cardiology)">Dr. Arvind Malhotra (Cardiology, ₹900)</option>
+                  <option value="Dr. Vivek Srivastava (Diabetology)">Dr. Vivek Srivastava (Diabetology, ₹550)</option>
+                </select>
+              </div>
+
+              <div class="form-grid-2">
+                <div>
+                  <label class="field-label" for="bookDate">Preferred date</label>
+                  <input class="field-input" type="date" id="bookDate" required />
+                </div>
+                <div>
+                  <label class="field-label" for="bookSlot">Time window</label>
+                  <select class="field-select" id="bookSlot">
+                    <option value="Morning (10:00 to 12:30)">Morning (10:00 to 12:30)</option>
+                    <option value="Afternoon (12:30 to 15:30)">Afternoon (12:30 to 15:30)</option>
+                    <option value="Evening (16:00 to 19:30)">Evening (16:00 to 19:30)</option>
+                  </select>
+                </div>
+              </div>
+
+              <div>
+                <label class="field-label" for="bookNotes">Reason for visit</label>
+                <textarea class="field-textarea" id="bookNotes" rows="3" placeholder="Optional note for reception"></textarea>
+              </div>
+
+              <button class="btn btn-primary" type="submit">Confirm OPD request</button>
+            </form>
+
+            <div class="booking-confirm-box" id="bookingConfirmBox" role="status"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer"></div>
+
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/layout.js"></script>
+  <script src="assets/js/main.js"></script>
+  <script src="assets/js/doctors.js"></script>
+  <script src="assets/js/custom-select.js"></script>
+</body>
+</html>

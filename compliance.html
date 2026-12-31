@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Compliance and QR standee: Awadh MedCentre &amp; Pharmacy</title>
+  <meta name="description" content="Public UP FSDA Circular FSDA/OC/2026-27/3208 disclosure record including drug licences, pharmacist photo and UPPC number, and printable counter QR standee." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="assets/js/tailwind-config.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/qrcode-generator@1.4.4/qrcode.min.js" defer></script>
+
+  <link rel="stylesheet" href="assets/css/main.css" />
+  <link rel="stylesheet" href="assets/css/compliance.css" />
+  <link rel="stylesheet" href="assets/css/media.css" />
+</head>
+<body>
+  <div id="site-header"></div>
+
+  <main>
+    <section class="page-hero">
+      <div class="site-container">
+        <div class="page-hero-grid">
+          <div data-reveal>
+            <nav class="breadcrumb" aria-label="Breadcrumb">
+              <a href="index.html">Overview</a>
+              <span aria-hidden="true">/</span>
+              <span>Compliance</span>
+            </nav>
+            <h1 class="page-title">Licences and counter QR</h1>
+            <p class="section-lead">Public declarations required under UP FSDA Circular FSDA/OC/2026-27/3208, accessible without login.</p>
+          </div>
+
+          <div class="page-meta-box" data-reveal="scale">
+            <div class="text-xs text-muted mb-1">Licence holder</div>
+            <div class="font-display text-lg text-ink">Dr. Meera Tiwari &amp; Awadh Health LLP</div>
+            <div class="text-xs text-ink-2 mt-1">14-A, Vibhuti Khand, Gomti Nagar, Lucknow 226010</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-band">
+      <div class="site-container">
+        <div class="mb-8" data-reveal>
+          <h2 class="section-heading">Active drug licences</h2>
+        </div>
+
+        <div class="licence-cards-grid" id="licencesGrid"></div>
+      </div>
+    </section>
+
+    <section class="section-band surface-white" id="pharmacist-record">
+      <div class="site-container">
+        <div class="mb-8" data-reveal>
+          <h2 class="section-heading">Registered pharmacist</h2>
+        </div>
+
+        <div class="pharmacist-spotlight" data-reveal>
+          <div class="pharmacist-portrait-box editorial-media">
+            <img
+              src="assets/images/pharmacist-portrait.jpg"
+              alt="Portrait of Mr. Rajesh Kumar Verma, Registered Pharmacist"
+            />
+          </div>
+
+          <div class="pharmacist-details-pane">
+            <div>
+              <h3 class="pharmacist-full-name">Mr. Rajesh Kumar Verma</h3>
+              <p class="text-sm text-ink-2 mt-1">B.Pharm (AKTU Lucknow), Senior Registered Pharmacist</p>
+              <span class="status-badge status-ok mt-3">On duty today</span>
+            </div>
+
+            <div class="credential-ledger">
+              <div class="credential-row">
+                <span class="credential-key">UPPC registration</span>
+                <span class="credential-val font-mono-data">UPPC/REG/2014/084712</span>
+              </div>
+              <div class="credential-row">
+                <span class="credential-key">Council</span>
+                <span class="credential-val">Uttar Pradesh Pharmacy Council</span>
+              </div>
+              <div class="credential-row">
+                <span class="credential-key">Primary shift</span>
+                <span class="credential-val">Mon to Sat, 09:00 to 19:00</span>
+              </div>
+              <div class="credential-row">
+                <span class="credential-key">Evening pharmacist</span>
+                <span class="credential-val">Ms. Ananya Shukla (UPPC/REG/2021/142908)</span>
+              </div>
+              <div class="credential-row">
+                <span class="credential-key">Premises</span>
+                <span class="credential-val">Plot 14, Vibhuti Khand, Lucknow 226010</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-band" id="qr-standee">
+      <div class="site-container">
+        <div class="standee-layout">
+          <div class="standee-print-target" data-reveal="scale">
+            <div class="standee-card">
+              <div class="standee-band">UP FSDA public disclosure</div>
+              <h3 class="standee-title">Awadh MedCentre &amp; Pharmacy</h3>
+              <p class="standee-subtitle">Vibhuti Khand, Gomti Nagar, Lucknow 226010</p>
+
+              <div class="standee-qr-frame" id="standeeQrCode"></div>
+
+              <div class="standee-url">https://awadhmedcentre-demo.in/compliance.html</div>
+
+              <div class="standee-meta-grid">
+                <div>
+                  <div class="standee-meta-label">Drug licence</div>
+                  <div class="standee-meta-val">UP-LKO-20-2026-04819</div>
+                </div>
+                <div>
+                  <div class="standee-meta-label">Pharmacist UPPC</div>
+                  <div class="standee-meta-val">UPPC/REG/2014/084712</div>
+                </div>
+                <div>
+                  <div class="standee-meta-label">Stock updated</div>
+                  <div class="standee-meta-val">24 Dec 2026</div>
+                </div>
+                <div>
+                  <div class="standee-meta-label">Circular</div>
+                  <div class="standee-meta-val">FSDA/OC/2026-27/3208</div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="no-print" data-reveal>
+            <h2 class="section-heading mb-4">Printable A5 counter QR standee</h2>
+            <p class="section-lead mb-5">Display this card at the billing counter so patients and inspectors can scan and verify details without logging in.</p>
+
+            <div class="standee-actions">
+              <button class="btn btn-primary" type="button" id="printStandeeBtn">Print A5 standee</button>
+              <button class="btn btn-outline" type="button" id="copyComplianceUrlBtn">Copy URL</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-band surface-white no-print">
+      <div class="site-container">
+        <div class="mb-8" data-reveal>
+          <h2 class="section-heading">Six-point readiness checklist</h2>
+        </div>
+
+        <div class="checklist-grid">
+          <div class="checklist-item" data-reveal>
+            <div class="checklist-item-top">
+              <span class="font-mono-data text-xs text-muted">01</span>
+              <span class="status-badge status-ok">Verified</span>
+            </div>
+            <h3 class="checklist-title">Firm and address</h3>
+            <p class="checklist-desc">Exact shop name and premises matching Form 20/21.</p>
+          </div>
+          <div class="checklist-item delay-1" data-reveal>
+            <div class="checklist-item-top">
+              <span class="font-mono-data text-xs text-muted">02</span>
+              <span class="status-badge status-ok">Verified</span>
+            </div>
+            <h3 class="checklist-title">Licence holder</h3>
+            <p class="checklist-desc">Registered entity name, address, and validity window.</p>
+          </div>
+          <div class="checklist-item delay-2" data-reveal>
+            <div class="checklist-item-top">
+              <span class="font-mono-data text-xs text-muted">03</span>
+              <span class="status-badge status-ok">Verified</span>
+            </div>
+            <h3 class="checklist-title">Pharmacist photo</h3>
+            <p class="checklist-desc">Portrait, degree, shift hours, and UPPC number.</p>
+          </div>
+          <div class="checklist-item" data-reveal>
+            <div class="checklist-item-top">
+              <span class="font-mono-data text-xs text-muted">04</span>
+              <span class="status-badge status-ok">Verified</span>
+            </div>
+            <h3 class="checklist-title">Weekly stock feed</h3>
+            <p class="checklist-desc">Inventory refreshed every 7 days with CSV download.</p>
+          </div>
+          <div class="checklist-item delay-1" data-reveal>
+            <div class="checklist-item-top">
+              <span class="font-mono-data text-xs text-muted">05</span>
+              <span class="status-badge status-ok">Verified</span>
+            </div>
+            <h3 class="checklist-title">PTR and PTC table</h3>
+            <p class="checklist-desc">Manufacturer, generic name, purchase price, and MRP.</p>
+          </div>
+          <div class="checklist-item delay-2" data-reveal>
+            <div class="checklist-item-top">
+              <span class="font-mono-data text-xs text-muted">06</span>
+              <span class="status-badge status-ok">Verified</span>
+            </div>
+            <h3 class="checklist-title">Counter QR display</h3>
+            <p class="checklist-desc">Printable A5 standee opening straight to this page.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer"></div>
+
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/layout.js"></script>
+  <script src="assets/js/main.js"></script>
+  <script src="assets/js/compliance.js"></script>
+</body>
+</html>

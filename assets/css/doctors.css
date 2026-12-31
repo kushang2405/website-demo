@@ -1,0 +1,185 @@
+/* ==========================================================================
+   DOCTORS & APPOINTMENTS PAGE STYLES (doctors.html) — Apple Monochrome Glass
+   ========================================================================== */
+
+.specialty-filter-bar {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  flex-wrap: wrap;
+  padding: 5px;
+  border-radius: var(--radius-pill);
+  background-color: var(--color-paper-2);
+  border: 1px solid var(--color-rule);
+  margin-bottom: 32px;
+}
+
+.filter-pill {
+  padding: 9px 20px;
+  border: 0;
+  background: transparent;
+  color: var(--color-ink-2);
+  font-size: 0.88rem;
+  font-weight: 500;
+  border-radius: var(--radius-pill);
+  cursor: pointer;
+  white-space: nowrap;
+  transition: background-color var(--dur-fast) var(--ease-apple),
+    color var(--dur-fast) var(--ease-apple),
+    box-shadow var(--dur-fast) var(--ease-apple);
+}
+
+.filter-pill:hover {
+  color: var(--color-ink);
+}
+
+.filter-pill.is-active {
+  background-color: var(--color-ink);
+  color: var(--color-surface);
+  box-shadow: var(--shadow-card);
+}
+
+.doctors-full-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 24px;
+}
+
+.doc-card {
+  border-radius: var(--radius-card);
+  border: 1px solid var(--color-rule);
+  background-color: var(--color-surface);
+  padding: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  box-shadow: var(--shadow-card);
+}
+
+.doc-card.is-hidden {
+  display: none;
+}
+
+.doc-photo-box {
+  aspect-ratio: 4 / 4.2;
+  border-radius: var(--radius-md);
+}
+
+.doc-photo-box img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: top center;
+}
+
+.doc-body {
+  padding: 4px 8px 8px 8px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  flex: 1;
+}
+
+.doc-specialty {
+  font-size: 0.82rem;
+  color: var(--color-muted);
+  font-weight: 500;
+}
+
+.doc-name {
+  font-size: 1.24rem;
+  font-weight: 600;
+  color: var(--color-ink);
+}
+
+.doc-qual {
+  font-size: 0.86rem;
+  color: var(--color-ink-2);
+  margin: 0;
+}
+
+.doc-reg {
+  font-family: var(--font-outlier);
+  font-size: 0.78rem;
+  color: var(--color-muted);
+  margin: 0 0 8px 0;
+}
+
+.doc-meta-foot {
+  margin-top: auto;
+  padding-top: 14px;
+  border-top: 1px solid var(--color-rule);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.doc-slot {
+  font-family: var(--font-outlier);
+  font-size: 0.78rem;
+  color: var(--color-ink-2);
+}
+
+/* Booking Layout */
+.booking-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.15fr);
+  gap: 48px;
+  align-items: start;
+}
+
+.opd-info-box {
+  border-radius: var(--radius-card);
+  border: 1px solid var(--color-rule);
+  background-color: var(--color-paper);
+  padding: 24px;
+}
+
+.opd-row {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 13px 0;
+  border-bottom: 1px solid var(--color-rule);
+  font-size: 0.86rem;
+}
+
+.opd-row:last-child {
+  border-bottom: 0;
+}
+
+.booking-form-card {
+  border-radius: var(--radius-panel);
+  border: 1px solid var(--color-rule);
+  background-color: var(--color-paper);
+  padding: 32px;
+  box-shadow: var(--shadow-card);
+}
+
+.form-grid-2 {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: 16px;
+}
+
+.form-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.booking-confirm-box {
+  display: none;
+  margin-top: 16px;
+  padding: 16px 20px;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--color-ok-border);
+  background-color: var(--color-ok-bg);
+  color: var(--color-ok-ink);
+  font-size: 0.9rem;
+}
+
+.booking-confirm-box.is-visible {
+  display: block;
+}
