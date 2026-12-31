@@ -18,7 +18,7 @@ window.SITE_DATA = {
     emergencyPhone: "+91 94150 00219",
     whatsapp: "919415000219",
     email: "desk@awadhmedcentre-demo.in",
-    websiteUrl: "https://awadhmedcentre-demo.in/compliance.html",
+    websiteUrl: "https://pharmacy.stacklume.tech/compliance.html",
     circularRef: "UP FSDA/OC/2026-27/3208",
     lastStockSync: "24 Dec 2026, 08:30 AM IST",
     nextScheduledSync: "31 Dec 2026 (Weekly Cycle)",
